@@ -31,22 +31,15 @@ Laravel Setanjo provides a clean, intuitive API for managing application setting
 
 ### Core Concepts
 - [Tenancy Modes](Tenancy-Modes) - Understanding strict vs polymorphic modes
-- [Type Casting](Type-Casting) - How Setanjo handles different data types
 - [Caching Strategy](Caching) - Performance optimization with caching
 
 ### API Reference
 - [Settings API](API-Reference) - Complete method documentation
-- [Repository Interface](Repository-Interface) - Custom repository implementations
-- [Exception Handling](Exception-Handling) - Error handling and validation
 
 ### Advanced Usage
-- [Custom Configuration](Advanced-Configuration) - Advanced setup options
 - [Commands](Commands) - Artisan commands for management
-- [Testing](Testing) - Testing your settings in Laravel applications
 
 ### Examples & Recipes
-- [Common Patterns](Common-Patterns) - Real-world usage examples
-- [Migration Guide](Migration-Guide) - Migrating from other settings packages
 - [Performance Tips](Performance-Tips) - Optimization best practices
 
 ## 🤝 Community
