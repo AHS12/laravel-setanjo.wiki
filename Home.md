@@ -31,7 +31,6 @@ Laravel Setanjo provides a clean, intuitive API for managing application setting
 
 ### Core Concepts
 - [Tenancy Modes](Tenancy-Modes) - Understanding strict vs polymorphic modes
-- [Caching Strategy](Caching) - Performance optimization with caching
 
 ### API Reference
 - [Settings API](API-Reference) - Complete method documentation
