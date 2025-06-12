@@ -9,7 +9,7 @@
 - [Tenancy Modes](Tenancy-Modes) - Understanding strict vs polymorphic modes
 
 ### API Reference
-- [Settings API](API-Reference) - Complete method documentation
+- [Facade API Reference](API-Reference) - Complete method documentation
 - [HasSettings Trait](HasSettings-Trait) - Uses of HasSrttings trait
 
 ### Advanced Usage
