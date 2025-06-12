@@ -22,6 +22,11 @@ Laravel Setanjo provides a clean, intuitive API for managing application setting
 - **A/B Testing**: Dynamic feature toggles per user/tenant
 - **Dynamic Configuration**: Runtime application behavior changes
 
+## 🤝 Community
+- [Contributing Guidelines](https://github.com/ahs12/laravel-setanjo/blob/main/CONTRIBUTING.md)
+- [Issue Tracker](https://github.com/ahs12/laravel-setanjo/issues)
+- [Discussions](https://github.com/ahs12/laravel-setanjo/discussions)
+
 ## 📄 License
 
 Laravel Setanjo is open-source software licensed under the [MIT License](https://github.com/ahs12/laravel-setanjo/blob/main/LICENSE.md).
