@@ -1,5 +1,3 @@
-# Quick Start Guide
-
 Get up and running with Laravel Setanjo in just a few minutes.
 
 ## 1. Installation
@@ -76,4 +74,3 @@ if (!Settings::get('registration_enabled', true)) {
 
 - [Setup Guide](Setup) - Configure tenancy modes
 - [API Reference](API-Reference) - Explore all methods
-- [Type Casting](Type-Casting) - Understanding data types
