@@ -1,5 +1,3 @@
-# API Reference
-
 Complete reference for all Laravel Setanjo methods and classes.
 
 ## Facade Methods
