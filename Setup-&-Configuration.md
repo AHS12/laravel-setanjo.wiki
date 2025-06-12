@@ -408,5 +408,4 @@ Settings::set('cache_test', 'cached_value');
 
 - **[API Reference](API-Reference)** - Learn all available methods
 - **[Type Casting](Type-Casting)** - Understand how data types work
-- **[Caching](Caching)** - Deep dive into caching strategies
 - **[Commands](Commands)** - Learn about management commands
