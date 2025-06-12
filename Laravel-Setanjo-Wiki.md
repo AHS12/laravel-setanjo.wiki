@@ -1,5 +1,3 @@
-# Laravel Setanjo Wiki
-
 Welcome to the official documentation for **Laravel Setanjo** - a powerful multi-tenant settings package for Laravel applications.
 
 ## 🚀 Overview
