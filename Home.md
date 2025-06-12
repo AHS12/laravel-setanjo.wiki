@@ -26,7 +26,7 @@ Laravel Setanjo provides a clean, intuitive API for managing application setting
 
 ### Getting Started
 - [Installation Guide](Installation) - Set up Setanjo in your Laravel project
-- [Setup & Configuration](Setup & Configuration) - Configure tenancy modes and basic options
+- [Setup & Configuration](Setup-&-Configuration) - Configure tenancy modes and basic options
 - [Quick Start Examples](Quick-Start) - Get up and running in minutes
 
 ### Core Concepts
