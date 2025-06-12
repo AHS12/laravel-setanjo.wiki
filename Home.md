@@ -34,7 +34,7 @@ Laravel Setanjo provides a clean, intuitive API for managing application setting
 
 ### API Reference
 - [Settings API](API-Reference) - Complete method documentation
-- [Trait](Trait-uses) - Uses of HasSrttings trait
+- [HasSettings Trait](HasSettings-Trait) - Uses of HasSrttings trait
 
 ### Advanced Usage
 - [Commands](Commands) - Artisan commands for management
