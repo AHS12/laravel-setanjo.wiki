@@ -180,7 +180,7 @@ php artisan tinker
 
 After installation:
 
-1. **[Basic Setup](Setup)** - Configure tenancy modes and basic options
+1. **[Setup & Configuration](Setup-&-Configuration)** - Configure tenancy modes and basic options
 2. **[Quick Start](Quick-Start)** - Learn basic usage patterns
 3. **[API Reference](API-Reference)** - Explore all available methods
 
