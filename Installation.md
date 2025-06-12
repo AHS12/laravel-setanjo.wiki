@@ -1,5 +1,3 @@
-# Installation Guide
-
 This guide will walk you through installing and setting up Laravel Setanjo in your Laravel application.
 
 ## Requirements
