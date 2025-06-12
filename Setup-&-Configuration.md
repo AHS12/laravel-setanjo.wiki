@@ -1,5 +1,3 @@
-# Setup & Configuration Guide
-
 This guide covers basic and advanced configuration options for Laravel Setanjo.
 
 ## Quick Setup Options
