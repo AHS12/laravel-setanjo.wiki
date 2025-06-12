@@ -1,5 +1,3 @@
-# HasSettings Trait
-
 Access settings directly from your Eloquent models with a clean, object-oriented approach.
 
 ## Setup
