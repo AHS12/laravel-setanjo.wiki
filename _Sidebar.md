@@ -1,5 +1,6 @@
 ## 📚 Documentation Structure
-
+### Home
+- [Home](Home) - Homepage of the wiki
 ### Getting Started
 - [Installation Guide](Installation) - Set up Setanjo in your Laravel project
 - [Setup & Configuration](Setup-&-Configuration) - Configure tenancy modes and basic options
